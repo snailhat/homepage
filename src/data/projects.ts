@@ -5,6 +5,14 @@ export type Project = {
   site?: string;
 };
 
+export function displayNameFromRepo(repo: string): string {
+  const name = repo.split('/').pop() ?? '';
+  return name
+    .split(/[-_]/)
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1).toLowerCase())
+    .join(' ');
+}
+
 export const projects: Project[] = [
   {
     name: 'hate-highlighter',
@@ -21,5 +29,12 @@ export const projects: Project[] = [
     name: 'movies',
     description: 'snailhat project.',
     repo: 'https://github.com/snailhat/movies',
+    site: 'https://movies.snailhat.com',
+  },
+  {
+    name: 'drums',
+    description: 'snailhat project.',
+    repo: 'https://github.com/snailhat/drum-app',
+    site: 'https://drums.snailhat.com',
   },
 ];

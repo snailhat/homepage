@@ -10,7 +10,7 @@ export default function App() {
       <Box component="main" sx={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
         <Container sx={{ py: 4 }}>
           <Typography component="h1" variant="h4" sx={{ mb: 2, textAlign: 'center' }}>
-            snailhat
+            SnailHat
           </Typography>
           <Typography variant="body2" sx={{ mb: 6, textAlign: 'center', color: 'text.secondary' }}>
             A directory of snailhat projects.
