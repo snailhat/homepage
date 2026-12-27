@@ -8,7 +8,8 @@ export type Project = {
 export const projects: Project[] = [
   {
     name: 'hate-highlighter',
-    description: 'Browser extension and companion website that highlights and explains hate speech as you browse the web.',
+    description:
+      'Browser extension and companion website that highlights and explains hate speech as you browse the web.',
     repo: 'https://github.com/snailhat/hate-highlighter',
     site: 'https://hate-highlighter.snailhat.com',
   },
@@ -21,5 +22,12 @@ export const projects: Project[] = [
     name: 'movies',
     description: 'Collection of tools for answering questions about movies and TV shows.',
     repo: 'https://github.com/snailhat/movies',
+  },
+  {
+    name: 'drums',
+    description:
+      'Drum practice app that generates random rhythm patterns as sheet music or flashcards.',
+    repo: 'https://github.com/snailhat/drum-app',
+    site: 'https://drums.snailhat.com',
   },
 ];
