@@ -34,12 +34,6 @@ export const projects: Project[] = [
   },
   {
     name: 'drums',
-    description: 'snailhat project.',
-    repo: 'https://github.com/snailhat/drum-app',
-    site: 'https://drums.snailhat.com',
-  },
-  {
-    name: 'drums',
     description:
       'Drum practice app that generates random rhythm patterns as sheet music or flashcards.',
     repo: 'https://github.com/snailhat/drum-app',
