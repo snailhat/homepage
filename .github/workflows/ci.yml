@@ -1,0 +1,11 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  checks:
+    uses: treilly94/gh-actions/.github/workflows/bun-pr-checks.yml@main
+    with:
+      directory: .
