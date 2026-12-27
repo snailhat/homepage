@@ -27,5 +27,6 @@ export const projects: Project[] = [
     name: 'drum-app',
     description: 'A drum machine web app.',
     repo: 'https://github.com/snailhat/drum-app',
+    site: 'https://drums.snailhat.com/',
   },
 ];
