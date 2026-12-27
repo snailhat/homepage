@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.0](https://github.com/snailhat/homepage/compare/v1.2.0...v1.3.0) (2026-12-27)
+
+
+### Features
+
+* describe what each snailhat project does ([7238cb0](https://github.com/snailhat/homepage/commit/7238cb0069b13d6a2ca4f798ed4f08862674f7b7))
+* describe what each snailhat project does ([d4a8a53](https://github.com/snailhat/homepage/commit/d4a8a5362e94aa2a822bd693bd2cb035ceed25a2))
+
 ## [1.2.0](https://github.com/snailhat/homepage/compare/v1.1.0...v1.2.0) (2026-12-27)
 
 
