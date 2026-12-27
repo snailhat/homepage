@@ -1,6 +1,6 @@
 /// <reference types="vitest/globals" />
 
-import { projects } from './projects';
+import { displayNameFromRepo, projects } from './projects';
 
 describe('projects', () => {
   it('every project has a name, description, and parseable repo URL', () => {
@@ -16,5 +16,16 @@ describe('projects', () => {
   it('hate-highlighter has its deployed site URL', () => {
     const hateHighlighter = projects.find((project) => project.name === 'hate-highlighter');
     expect(hateHighlighter?.site).toBe('https://hate-highlighter.snailhat.com');
+  });
+});
+
+describe('displayNameFromRepo', () => {
+  it.each([
+    ['https://github.com/snailhat/drum-app', 'Drum App'],
+    ['https://github.com/snailhat/hate-highlighter', 'Hate Highlighter'],
+    ['https://github.com/snailhat/diving', 'Diving'],
+    ['https://github.com/snailhat/movies', 'Movies'],
+  ])('derives %s from %s', (repo, expected) => {
+    expect(displayNameFromRepo(repo)).toBe(expected);
   });
 });

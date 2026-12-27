@@ -1,10 +1,11 @@
 import { Button, Card, CardContent, CardHeader, Stack } from '@mui/material';
 import type { Project } from '../data/projects';
+import { displayNameFromRepo } from '../data/projects';
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
     <Card sx={{ minHeight: '100%', display: 'flex', flexDirection: 'column' }}>
-      <CardHeader title={project.name} subheader={project.description} />
+      <CardHeader title={displayNameFromRepo(project.repo)} subheader={project.description} />
       <CardContent sx={{ flexGrow: 1 }}>
         <Stack direction="row" spacing={1} sx={{ flexWrap: 'wrap' }}>
           {project.site ? (
