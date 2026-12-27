@@ -11,7 +11,7 @@ function formatName(name: string): string {
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <Card sx={{ minHeight: '100%', display: 'flex', flexDirection: 'column' }}>
+    <Card sx={{ minHeight: '360px', display: 'flex', flexDirection: 'column' }}>
       <CardHeader title={formatName(project.name)} subheader={project.description} />
       <CardContent sx={{ flexGrow: 1 }}>
         <Stack direction="row" spacing={1} sx={{ flexWrap: 'wrap' }}>
