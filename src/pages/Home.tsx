@@ -4,9 +4,12 @@ import { projects } from '../data/projects';
 
 export default function Home() {
   return (
-    <Stack direction="row" spacing={3} sx={{ flexWrap: 'wrap', justifyContent: 'center' }}>
+    <Stack direction="row" spacing={4} sx={{ flexWrap: 'wrap', justifyContent: 'center' }}>
       {projects.map((project) => (
-        <Box key={project.name} sx={{ width: ['100%', '50%', '33.333%'] }}>
+        <Box
+          key={project.name}
+          sx={{ width: ['100%', '50%', '33.333%'], p: 2, boxSizing: 'border-box' }}
+        >
           <ProjectCard project={project} />
         </Box>
       ))}
