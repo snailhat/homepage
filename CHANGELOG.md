@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.0](https://github.com/snailhat/homepage/compare/v1.3.0...v1.4.0) (2026-12-27)
+
+
+### Features
+
+* add drums project to homepage directory ([91229b2](https://github.com/snailhat/homepage/commit/91229b2b20d9e07bb15e1db2fca576827ffdc460))
+* add drums project to homepage directory ([a24694b](https://github.com/snailhat/homepage/commit/a24694bb7ecf7661130422ae5114af7e7fec86ce))
+
 ## [1.3.0](https://github.com/snailhat/homepage/compare/v1.2.0...v1.3.0) (2026-12-27)
 
 
