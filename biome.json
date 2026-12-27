@@ -6,7 +6,7 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": ["**", "!!**/dist", "!!**/CHANGELOG.md", "!!docs/plan.md"]
+    "includes": ["**", "!!**/dist", "!!**/CHANGELOG.md"]
   },
   "formatter": {
     "enabled": true,
