@@ -12,7 +12,15 @@ A simple, static web app at `https://snailhat.com/` that acts as a directory of 
 
 ## Current state
 
-**Not scaffolded yet.** Only this `CLAUDE.md` and the saved plan in `docs/plan.md` exist. When implementation starts, follow the plan in `docs/plan.md` and the workspace standards in the root `~/Documents/code/CLAUDE.md`.
+**Scaffolded.** `src/` contains `App.tsx`, `main.tsx`, `theme.ts`, `pages/` (HomePage, DictionaryPage, TermDetailPage), `components/` (SeverityBadge, Navbar), `data/projects.ts`. There is a `Makefile` (`make install/dev/build/lint/test/typecheck/format`), `biome.json` (lint/format), `vitest.config.ts`, `tsconfig.json`, `bun.lock`, plus `README.md`, `LICENSE` (GPL-3.0) and `CHANGELOG.md` (release-please). `dist/` is the production build output.
+
+Project list is hard-coded in `src/data/projects.ts` (4 projects: hate-highlighter, diving, movies, drums) and edited by hand as new snailhat projects are added — no dynamic GitHub API fetch.
+
+- **Stack**: React 19 + Vite, TypeScript, MUI, bun; Biome + vitest (per `reference/web-ui.md` and workspace standards)
+- **Not a PWA** — plain static site, no manifest/service worker
+- **Deploy**: GitHub Pages via GitHub Actions (lint/test/typecheck → release-please → publish); custom domain `snailhat.com` will be wired up later — no `CNAME` file yet
+- **Remote**: GitHub repo `snailhat/homepage` (public, mature/production org), default branch `main`, GitHub Issues for tracking
+- **Licence**: GPL-3.0 (workspace default)
 
 ## Agreed decisions
 
