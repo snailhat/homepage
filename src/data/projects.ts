@@ -21,5 +21,6 @@ export const projects: Project[] = [
     name: 'movies',
     description: 'snailhat project.',
     repo: 'https://github.com/snailhat/movies',
+    site: 'https://movies.snailhat.com',
   },
 ];
