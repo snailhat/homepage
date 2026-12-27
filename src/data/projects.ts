@@ -16,18 +16,18 @@ export function displayNameFromRepo(repo: string): string {
 export const projects: Project[] = [
   {
     name: 'hate-highlighter',
-    description: 'Browser extension and website highlighting and explaining hate speech.',
+    description: 'Browser extension and companion website that highlights and explains hate speech as you browse the web.',
     repo: 'https://github.com/snailhat/hate-highlighter',
     site: 'https://hate-highlighter.snailhat.com',
   },
   {
     name: 'diving',
-    description: 'Firebase-hosted app.',
+    description: 'Scuba diving app for logging your dives and discovering new places to go diving.',
     repo: 'https://github.com/snailhat/diving',
   },
   {
     name: 'movies',
-    description: 'snailhat project.',
+    description: 'Collection of tools for answering questions about movies and TV shows.',
     repo: 'https://github.com/snailhat/movies',
     site: 'https://movies.snailhat.com',
   },
