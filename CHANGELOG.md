@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.1](https://github.com/snailhat/homepage/compare/v1.4.0...v1.4.1) (2026-12-27)
+
+
+### Bug Fixes
+
+* remove duplicate drum app entry from project directory ([844caf2](https://github.com/snailhat/homepage/commit/844caf23191bd57ba8b767d0165c34ae7e5b1987))
+* remove duplicate drum app entry from project directory ([6ffb032](https://github.com/snailhat/homepage/commit/6ffb0326cf0b31b79562912907d96e6b8b028355))
+
 ## [1.4.0](https://github.com/snailhat/homepage/compare/v1.3.0...v1.4.0) (2026-12-27)
 
 
