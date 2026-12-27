@@ -17,6 +17,11 @@ describe('projects', () => {
     const hateHighlighter = projects.find((project) => project.name === 'hate-highlighter');
     expect(hateHighlighter?.site).toBe('https://hate-highlighter.snailhat.com');
   });
+
+  it('movies has its deployed site URL', () => {
+    const movies = projects.find((project) => project.name === 'movies');
+    expect(movies?.site).toBe('https://movies.snailhat.com');
+  });
 });
 
 describe('displayNameFromRepo', () => {
